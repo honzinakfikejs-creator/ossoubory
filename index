@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <title>Moje stránka</title>
+</head>
+<body>
+  <header>
+    <h1>Hlavní nadpis</h1>
+  </header>
+  <main>
+    <p>Obsah stránky.</p>
+  </main>
+</body>
+</html>
